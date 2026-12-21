@@ -1,6 +1,6 @@
 {
   "run_id": "gh-34",
-  "stage": "REVIEWING",
+  "stage": "DONE",
   "planner_complete": true,
   "coder_complete": true,
   "tester_complete": true,
@@ -32,11 +32,19 @@
       "agent": "tester",
       "note": "tests approved",
       "timestamp": "2026-12-21T18:17:11.533978Z"
+    },
+    {
+      "iteration": 0,
+      "from_stage": "REVIEWING",
+      "to_stage": "DONE",
+      "agent": "reviewer",
+      "note": "tester + reviewer approved",
+      "timestamp": "2026-12-21T18:17:13.975778Z"
     }
   ],
   "branch": "run/gh-34",
   "pr_number": 41,
   "pr_url": "https://github.com/Muthoni-Angie/Agentic/pull/41",
   "created_at": "2026-12-21T18:17:05.827019Z",
-  "updated_at": "2026-12-21T18:17:11.533993Z"
+  "updated_at": "2026-12-21T18:17:13.975791Z"
 }
