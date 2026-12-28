@@ -1,11 +1,11 @@
 {
   "run_id": "gh-35",
-  "stage": "CODING",
+  "stage": "TESTING",
   "planner_complete": true,
   "coder_complete": true,
-  "tester_complete": false,
+  "tester_complete": true,
   "reviewer_complete": false,
-  "tester_approved": false,
+  "tester_approved": true,
   "reviewer_approved": false,
   "iteration": 0,
   "history": [
@@ -16,11 +16,19 @@
       "agent": "planner",
       "note": "",
       "timestamp": "2026-12-28T19:29:59.292605Z"
+    },
+    {
+      "iteration": 0,
+      "from_stage": "CODING",
+      "to_stage": "TESTING",
+      "agent": "coder",
+      "note": "",
+      "timestamp": "2026-12-28T19:30:03.428039Z"
     }
   ],
   "branch": "run/gh-35",
-  "pr_number": null,
-  "pr_url": null,
+  "pr_number": 42,
+  "pr_url": "https://github.com/Muthoni-Angie/Agentic/pull/42",
   "created_at": "2026-12-28T19:29:59.033027Z",
-  "updated_at": "2026-12-28T19:29:59.292632Z"
+  "updated_at": "2026-12-28T19:30:03.428051Z"
 }
